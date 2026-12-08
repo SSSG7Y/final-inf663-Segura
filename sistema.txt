@@ -1,2 +1,7 @@
 Nombre: Saulo Sergio Segura Garnica 
 Sistema de Gestion de Ventas para una cafetería 
+
+Requisitos Funcionales:
+1. RF01 - Gestión de productos y menú: Permitir registrar, modificar y consultar bebidas, alimentos y precios disponibles en la cafetería.
+2. RF02 - Registro de pedidos y ventas: Permitir tomar órdenes de clientes, calcular el total automáticamente y generar el comprobante de venta.
+3. RF03 - Control de inventario de insumos: Descontar automáticamente los ingredientes utilizados en cada venta y alertar cuando el stock esté bajo.
